@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vargani4artem-boop.github.io/asoka-medspa-beyond-glp1/sitemap.xml
